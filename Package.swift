@@ -231,9 +231,9 @@ let package = Package(
                 ]
                ),
         .binaryTarget(name: "onnxruntime",
-                            url: "https://download.onnxruntime.ai/pod-archive-onnxruntime-c-1.22.0.zip",
+                            url: "https://github.com/piper-tts-apps/piper1-gpl-spm/releases/download/0.1.25/pod-archive-onnxruntime-c-1.22.0.zip",
                             // SHA256 checksum
-                            checksum: "90d9de5a139087a6b05a18125d01d01d198820e1731e6f0f11b38749b2ab181f")
+                            checksum: "2b8d4a4202e5af34e8d952e135c42c8ad4379c36b8d466d24b27b432e32cba1c")
     ],
     cxxLanguageStandard: .cxx17
 )
